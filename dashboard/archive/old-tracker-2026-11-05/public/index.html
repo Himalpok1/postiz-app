@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PostvixFork Tracker</title>
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>
+    try { var t = localStorage.getItem('tracker-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="rail">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span>PostvixFork</span></a>
+      <nav aria-label="Dashboard sections"><ol id="nav" class="nav"></ol></nav>
+      <div class="rail-foot">
+        <p id="sync" class="sync" role="status" aria-live="polite">Connecting</p>
+        <button id="theme" class="link-btn" type="button">Switch theme</button>
+      </div>
+    </aside>
+
+    <main id="main" class="main">
+      <span id="top"></span>
+      <div id="banner" class="banner" role="alert" hidden></div>
+      <header id="masthead" class="masthead"></header>
+      <section id="setup" aria-label="Getting started"></section>
+      <section id="brief" class="brief" aria-label="At a glance"></section>
+
+      <section class="section" id="going" aria-labelledby="h-going"></section>
+      <section class="section" id="process" aria-labelledby="h-process"></section>
+      <section class="section" id="where" aria-labelledby="h-where"></section>
+      <section class="section" id="achieved" aria-labelledby="h-achieved"></section>
+      <section class="section" id="planning" aria-labelledby="h-planning"></section>
+      <section class="section" id="work" aria-labelledby="h-work"></section>
+
+      <footer class="foot">Stored on this computer in <code>dashboard/data/tracker.json</code>.</footer>
+    </main>
+  </div>
+
+  <dialog id="dialog" class="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="banner">This dashboard needs JavaScript.</p></noscript>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

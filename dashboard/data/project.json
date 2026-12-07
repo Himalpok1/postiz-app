@@ -1,0 +1,466 @@
+{
+  "name": "Castrapid",
+  "summary": "Schedule social media posts to many channels from one calendar. A paid hosted product built from the open-source Postiz.",
+  "links": {
+    "app": "https://app.castrapid.com",
+    "website": "https://castrapid.com"
+  },
+  "website": {
+    "publishedCommit": "8176d8ad"
+  },
+  "stages": [
+    {
+      "id": "ours",
+      "name": "Make it ours",
+      "goal": "Our name, our look, our prices, and the features we cut are gone."
+    },
+    {
+      "id": "online",
+      "name": "Put it online",
+      "goal": "The website and the app run on the real internet."
+    },
+    {
+      "id": "channels",
+      "name": "Test the channels",
+      "goal": "Get developer accounts and publish one real post on each main channel."
+    },
+    {
+      "id": "payments",
+      "name": "Take payments",
+      "goal": "Customers can pay by card, from trial to renewal. This waits until the channels are tested."
+    },
+    {
+      "id": "open",
+      "name": "Open to customers",
+      "goal": "Everything a paying customer depends on is ready, then signup opens."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-postiz-trial",
+      "stage": null,
+      "who": "you",
+      "title": "Decide whether to keep the Postiz research trial",
+      "why": "It charges your card $29 on Nov 12 unless you cancel it first.",
+      "due": "2026-11-12"
+    },
+    {
+      "id": "t-rebrand",
+      "stage": "ours",
+      "who": "claude",
+      "title": "Rename the product to Castrapid and remove links to Postiz",
+      "done": true,
+      "doneAt": "2026-11-04"
+    },
+    {
+      "id": "t-cuts",
+      "stage": "ours",
+      "who": "claude",
+      "title": "Remove AI generation and the Polotno editor",
+      "done": true,
+      "doneAt": "2026-11-04"
+    },
+    {
+      "id": "t-prices",
+      "stage": "ours",
+      "who": "you",
+      "title": "Approve plans and prices",
+      "done": true,
+      "doneAt": "2026-11-04"
+    },
+    {
+      "id": "t-limits",
+      "stage": "ours",
+      "who": "claude",
+      "title": "Enforce plan limits for X, storage and YouTube",
+      "done": true,
+      "doneAt": "2026-11-04"
+    },
+    {
+      "id": "t-design",
+      "stage": "ours",
+      "who": "you",
+      "title": "Approve the design and lock it",
+      "done": true,
+      "doneAt": "2026-11-04"
+    },
+    {
+      "id": "t-rollout",
+      "stage": "ours",
+      "who": "claude",
+      "title": "Roll the design out to the app screens",
+      "done": true,
+      "doneAt": "2026-11-04"
+    },
+    {
+      "id": "t-firstrun",
+      "stage": "ours",
+      "who": "claude",
+      "title": "Add a first-run checklist and an AI tools settings tab",
+      "done": true,
+      "doneAt": "2026-11-05"
+    },
+    {
+      "id": "t-site",
+      "stage": "online",
+      "who": "claude",
+      "title": "Publish the website on castrapid.com",
+      "done": true,
+      "doneAt": "2026-11-05"
+    },
+    {
+      "id": "t-vps",
+      "stage": "online",
+      "who": "claude",
+      "title": "Run the app on the server at app.castrapid.com",
+      "done": true,
+      "doneAt": "2026-11-05"
+    },
+    {
+      "id": "t-backup-choice",
+      "stage": "online",
+      "who": "you",
+      "title": "Choose how backups work",
+      "why": "Hostinger's own VPS backups only.",
+      "done": true,
+      "doneAt": "2026-11-05"
+    },
+    {
+      "id": "t-ch-bluesky",
+      "stage": "channels",
+      "who": "you",
+      "title": "Publish a real post on Bluesky",
+      "check": {
+        "channel": [
+          "bluesky"
+        ]
+      }
+    },
+    {
+      "id": "t-ch-x",
+      "stage": "channels",
+      "who": "you",
+      "title": "X: get a developer account, then publish one post",
+      "check": {
+        "channel": [
+          "x"
+        ]
+      }
+    },
+    {
+      "id": "t-ch-meta",
+      "stage": "channels",
+      "who": "you",
+      "title": "Facebook and Instagram: get a Meta developer app, then publish one post on each",
+      "check": {
+        "channel": [
+          "facebook",
+          "instagram"
+        ]
+      }
+    },
+    {
+      "id": "t-ch-threads",
+      "stage": "channels",
+      "who": "you",
+      "title": "Threads: add it to the Meta app, then publish one post",
+      "check": {
+        "channel": [
+          "threads"
+        ]
+      }
+    },
+    {
+      "id": "t-ch-youtube",
+      "stage": "channels",
+      "who": "you",
+      "title": "YouTube: get a Google developer project, then publish one video",
+      "check": {
+        "channel": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "t-ch-tiktok",
+      "stage": "channels",
+      "who": "you",
+      "title": "TikTok: get a developer account, then publish one video",
+      "check": {
+        "channel": [
+          "tiktok"
+        ]
+      }
+    },
+    {
+      "id": "t-ch-linkedin",
+      "stage": "channels",
+      "who": "you",
+      "title": "LinkedIn: get a developer app, then publish one post",
+      "check": {
+        "channel": [
+          "linkedin"
+        ]
+      }
+    },
+    {
+      "id": "t-ch-reddit",
+      "stage": "channels",
+      "who": "you",
+      "title": "Reddit: get a developer app, then publish one post",
+      "check": {
+        "channel": [
+          "reddit"
+        ]
+      }
+    },
+    {
+      "id": "t-ch-pinterest",
+      "stage": "channels",
+      "who": "you",
+      "title": "Pinterest: get a developer app, then publish one pin",
+      "check": {
+        "channel": [
+          "pinterest"
+        ]
+      }
+    },
+    {
+      "id": "t-stripe",
+      "stage": "payments",
+      "who": "you",
+      "title": "Give Claude the Stripe keys",
+      "why": "Wait until the channels are tested. Your keys already exist.",
+      "check": {
+        "env": [
+          "STRIPE_PUBLISHABLE_KEY",
+          "STRIPE_SECRET_KEY",
+          "STRIPE_SIGNING_KEY"
+        ]
+      }
+    },
+    {
+      "id": "t-billing-screen",
+      "stage": "payments",
+      "who": "claude",
+      "title": "Check the billing screen in the new design",
+      "why": "It can't open without Stripe keys, so nobody has seen it yet."
+    },
+    {
+      "id": "t-x-addon",
+      "stage": "payments",
+      "who": "claude",
+      "title": "Build buying the X analytics add-on and limit metric reads to accounts that have it",
+      "why": "Until then every X account gets X analytics free. Paid plans shouldn't launch without this."
+    },
+    {
+      "id": "t-unbilled",
+      "stage": "payments",
+      "who": "claude",
+      "title": "Turn off the setting that treats every account as fully paid",
+      "check": {
+        "envAbsent": [
+          "ALLOW_UNBILLED_LOCAL_DEV"
+        ]
+      }
+    },
+    {
+      "id": "t-legal",
+      "stage": "open",
+      "who": "you",
+      "title": "Give Claude your legal name, business address and governing law",
+      "why": "The Terms and Privacy pages must carry them before real customers."
+    },
+    {
+      "id": "t-who",
+      "stage": "open",
+      "who": "you",
+      "title": "Say who runs Castrapid, for the homepage",
+      "why": "Three design reviewers said the site can't read as a company without this."
+    },
+    {
+      "id": "t-email",
+      "stage": "open",
+      "who": "you",
+      "title": "Choose an email service",
+      "why": "None is set up, so the app can't send customers any email yet.",
+      "check": {
+        "env": [
+          "EMAIL_PROVIDER"
+        ]
+      }
+    },
+    {
+      "id": "t-storage",
+      "stage": "open",
+      "who": "claude",
+      "title": "Move media storage to Cloudflare R2",
+      "why": "Best done before customers upload, because media links are saved with their address.",
+      "check": {
+        "env": [
+          "CLOUDFLARE_BUCKETNAME"
+        ]
+      }
+    },
+    {
+      "id": "t-backups-paid",
+      "stage": "open",
+      "who": "you",
+      "title": "Switch to Hostinger's paid daily backups",
+      "why": "Your plan: the 7-day backups for now, daily once customers arrive."
+    },
+    {
+      "id": "t-i18n",
+      "stage": "open",
+      "who": "claude",
+      "title": "Translate the new wording",
+      "why": "The first-run checklist and AI tools tab are in English only."
+    },
+    {
+      "id": "t-case",
+      "stage": "open",
+      "who": "claude",
+      "title": "Change inherited Title Case labels to sentence case",
+      "why": "The design rules ask for sentence case."
+    },
+    {
+      "id": "t-open-signup",
+      "stage": "open",
+      "who": "claude",
+      "title": "Open signup",
+      "why": "This is the launch itself, and it comes last.",
+      "check": {
+        "flagOff": "DISABLE_REGISTRATION"
+      }
+    }
+  ],
+  "proven": [
+    {
+      "title": "Publishing a scheduled post through the server",
+      "how": "A scheduled post published on Bluesky and you saw it there.",
+      "at": "2026-11-05"
+    },
+    {
+      "title": "Connecting your own AI tool",
+      "how": "Your Claude app connected, and a draft it made showed up on the calendar.",
+      "at": "2026-11-05"
+    }
+  ],
+  "blindSpots": [
+    "Hostinger backups, because they live in Hostinger's control panel. Check the latest one there before a big update.",
+    "Real customer journeys such as signup and payment. Those need testing by hand.",
+    "Whether Stripe or the social networks have changed their rules."
+  ],
+  "milestones": [
+    {
+      "title": "The first real post went out through the live server",
+      "at": "2026-11-05"
+    },
+    {
+      "title": "The app went live at app.castrapid.com",
+      "at": "2026-11-05"
+    },
+    {
+      "title": "The website went live at castrapid.com",
+      "at": "2026-11-05"
+    },
+    {
+      "title": "The design was locked and rolled out to the app",
+      "at": "2026-11-04"
+    },
+    {
+      "title": "Plans and prices were approved",
+      "at": "2026-11-04"
+    },
+    {
+      "title": "The product became Castrapid",
+      "at": "2026-11-04"
+    }
+  ],
+  "decisions": [
+    {
+      "title": "Launch paid from day one",
+      "detail": "No free beta. A 7-day trial with a card required."
+    },
+    {
+      "title": "Stripe comes last",
+      "detail": "First prove the product works and get the developer accounts."
+    },
+    {
+      "title": "Built-in AI generation and Polotno stay out",
+      "detail": "Customers can still connect their own Claude, ChatGPT or Cursor."
+    },
+    {
+      "title": "No approvals or client reports at launch",
+      "detail": "That is why the $79 plan is called Scale, not Agency."
+    },
+    {
+      "title": "X analytics is an optional add-on",
+      "detail": "$5 a month per X account, tracking up to 300 posts a month."
+    },
+    {
+      "title": "Backups come only from Hostinger",
+      "detail": "Nothing is backed up on the server itself."
+    },
+    {
+      "title": "Signup stays closed until payments work",
+      "detail": "With billing off, every account counts as fully paid."
+    },
+    {
+      "title": "Never use Vercel",
+      "detail": "The website is on Hostinger and the app is on the VPS."
+    },
+    {
+      "title": "Colorful and light",
+      "detail": "Dark mode stays as a choice, but the look is light. The rules are in design.md."
+    }
+  ],
+  "places": [
+    {
+      "name": "The app",
+      "where": "app.castrapid.com, on the server at 45.90.220.192 in /opt/castrapid"
+    },
+    {
+      "name": "The website",
+      "where": "castrapid.com on Hostinger, built from the site folder"
+    },
+    {
+      "name": "The code",
+      "where": "github.com/Himalpok1/postiz-app"
+    },
+    {
+      "name": "Server login",
+      "where": "root, with the key at ~/.ssh/castrapid_vps"
+    },
+    {
+      "name": "App owner login",
+      "where": "support@castrapid.com"
+    },
+    {
+      "name": "Server secrets",
+      "where": "deploy/.env on the server only, never in the code"
+    },
+    {
+      "name": "Design rules",
+      "where": "design.md in the project folder"
+    },
+    {
+      "name": "This tracker's plan",
+      "where": "dashboard/data/project.json on this Mac"
+    }
+  ],
+  "deploy": [
+    "Claude does this for you. The steps are here for reference.",
+    "Push the code to GitHub.",
+    "On the server, in /opt/castrapid, run git pull --ff-only.",
+    "Build while the app stays up: docker compose build castrapid.",
+    "Restart it: docker compose up -d --no-build castrapid. The restart takes about 38 seconds."
+  ],
+  "plainChanges": {
+    "7452befb": "TikTok video uploads clean up properly when one fails",
+    "b4b2e0d9": "TikTok video uploads try again if TikTok has a temporary fault",
+    "3f9fd6bd": "Media errors now record what really went wrong",
+    "1ebef84b": "Removed made-up analytics trends and show watch time as time",
+    "4ddffad0": "Removed dead ends for new accounts and tidied leftover wording"
+  }
+}

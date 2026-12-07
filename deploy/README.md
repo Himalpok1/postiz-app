@@ -38,7 +38,7 @@ WEB_PORT=80
 WEB_TLS_PORT=443
 ```
 
-Create the owner account before starting `castrapid-web`, because while signup is closed the first person to register gets in. `deploy/backup.sh` runs nightly from cron and keeps 7 days in `/var/backups/castrapid`. Those copies are on the same machine, so they don't protect against losing it.
+Create the owner account before starting `castrapid-web`, because while signup is closed the first person to register gets in. Backups are Hostinger's VPS backups, managed in hPanel; nothing is backed up on the server itself.
 
 ## While payments are off
 

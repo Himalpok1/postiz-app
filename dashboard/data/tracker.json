@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "project": {
+    "name": "CastRapid",
+    "summary": "",
+    "startedAt": "2026-11-04",
+    "focus": "",
+    "processCustomized": false,
+    "setupDismissed": false,
+    "health": {
+      "status": "unset",
+      "note": "",
+      "setAt": null
+    }
+  },
+  "stages": [
+    {
+      "id": "7dc620d2-5c2a-4c88-922a-b651cebccbb3",
+      "name": "Define",
+      "goal": "Agree what PostvixFork is, who it is for, and what counts as done.",
+      "criteria": [
+        {
+          "id": "3f5b0af4-4024-4008-8891-12504a486db4",
+          "text": "Project purpose written down",
+          "done": false
+        },
+        {
+          "id": "466535cb-f5b6-4641-8218-a0db5992853e",
+          "text": "Scope of the first version agreed",
+          "done": false
+        },
+        {
+          "id": "810a45ae-9800-49ff-a7fc-910c16bdbdcd",
+          "text": "First milestone set",
+          "done": false
+        }
+      ],
+      "completedAt": null
+    },
+    {
+      "id": "38474e9f-3842-4ec6-90db-07a8fcf35eea",
+      "name": "Design",
+      "goal": "Decide how it will work before committing to code.",
+      "criteria": [
+        {
+          "id": "69bf4e4c-667b-4de8-b98b-950889276edb",
+          "text": "Architecture chosen",
+          "done": false
+        },
+        {
+          "id": "e24f2037-d62d-4f96-b5d2-087df83eec7b",
+          "text": "Key flows sketched",
+          "done": false
+        },
+        {
+          "id": "1be545d9-59af-42d6-b612-f40089df64a6",
+          "text": "Open questions listed on the board",
+          "done": false
+        }
+      ],
+      "completedAt": null
+    },
+    {
+      "id": "92cd098a-55ec-40e8-9b73-89c200cb2597",
+      "name": "Build",
+      "goal": "Turn the plan into working software, one milestone at a time.",
+      "criteria": [
+        {
+          "id": "28f5f2a0-487b-433d-b477-2862e051a06c",
+          "text": "Core flows work end to end",
+          "done": false
+        },
+        {
+          "id": "34f585bc-61fe-4bd6-9103-8a377e24fd38",
+          "text": "Work is tracked on the board",
+          "done": false
+        },
+        {
+          "id": "5e3564c6-f0b6-4622-a65e-cce39ff2f4cf",
+          "text": "Code committed regularly",
+          "done": false
+        }
+      ],
+      "completedAt": null
+    },
+    {
+      "id": "66f8bd6b-b624-4169-aced-e60992eac485",
+      "name": "Test",
+      "goal": "Prove it works and fix what does not.",
+      "criteria": [
+        {
+          "id": "8ba12472-63bc-4bbc-942c-197c7317e36c",
+          "text": "Main flows tested",
+          "done": false
+        },
+        {
+          "id": "bbfbc490-5cbe-4d88-ae25-6cb4ce6080ce",
+          "text": "High-priority bugs closed",
+          "done": false
+        },
+        {
+          "id": "0ff10ace-6f98-4dc9-bd5e-0f501731d4e5",
+          "text": "Known issues written down",
+          "done": false
+        }
+      ],
+      "completedAt": null
+    },
+    {
+      "id": "48891318-7eda-4aab-97bd-502778326a40",
+      "name": "Release",
+      "goal": "Ship it and capture what comes next.",
+      "criteria": [
+        {
+          "id": "b9ad5e59-f2f4-4078-a25a-f681f8889333",
+          "text": "Release checklist complete",
+          "done": false
+        },
+        {
+          "id": "36276c36-740e-4756-933f-99f0ea3bfcd1",
+          "text": "First version shipped",
+          "done": false
+        },
+        {
+          "id": "77af1daa-6802-414b-bbbe-564376a6e514",
+          "text": "Follow-up work added to the board",
+          "done": false
+        }
+      ],
+      "completedAt": null
+    }
+  ],
+  "currentStageId": "7dc620d2-5c2a-4c88-922a-b651cebccbb3",
+  "milestones": [],
+  "items": [],
+  "log": [
+    {
+      "id": "06326c7e-9cb5-40fa-9f21-bbe931560b1b",
+      "kind": "update",
+      "text": "Project started from an empty folder.",
+      "at": "2026-11-04T12:43:03.013Z"
+    },
+    {
+      "id": "a53f1ac4-0bdf-4d74-be38-81280b704123",
+      "kind": "win",
+      "text": "Local tracker dashboard set up.",
+      "at": "2026-11-04T12:43:03.013Z"
+    }
+  ]
+}

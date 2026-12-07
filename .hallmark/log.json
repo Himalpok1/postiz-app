@@ -1,5 +1,27 @@
 [
  {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "custom: locked design.md",
+  "nav": "left rail of room tiles",
+  "imagery": "none",
+  "sections": [
+   "today",
+   "to do",
+   "health",
+   "done",
+   "about"
+  ],
+  "signature": "the road to launch, which moves by itself as checks pass",
+  "prompt": "Project tracker on localhost that updates itself and matches the app",
+  "waived": [
+   "39b: only on the unstyled file render"
+  ],
+  "date": "2026-11-05"
+ },
+ {
   "scope": "app",
   "shape": "app screen",
   "theme": "custom: locked design.md",

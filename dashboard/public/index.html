@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Castrapid tracker</title>
+  <meta name="description" content="Where Castrapid stands right now: what to do, what is working, what needs a look.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-room="today">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="rail">
+      <a class="brand" href="#today" aria-label="Castrapid tracker, Today">
+        <svg width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="var(--logo-tile)"/><path d="M42.6 22.4a15 15 0 1 0 0 19.2" stroke="var(--color-ink)" stroke-width="8.5" stroke-linecap="round" fill="none"/><circle cx="47" cy="32" r="5.5" fill="var(--color-accent)"/></svg>
+        <span>Castrapid</span>
+      </a>
+      <nav aria-label="Tracker rooms"><ul id="nav" class="nav"></ul></nav>
+      <div class="rail-actions">
+        <a class="btn btn-primary" href="https://app.castrapid.com" target="_blank" rel="noopener">Open the app</a>
+        <a class="btn btn-quiet" href="https://castrapid.com" target="_blank" rel="noopener">Open the website</a>
+      </div>
+    </aside>
+
+    <main id="main" class="sheet">
+      <header class="sheet-head">
+        <h1 id="room-title">Today</h1>
+        <div class="sheet-head-side">
+          <p id="sync" class="sync" role="status" aria-live="polite">Connecting</p>
+          <button id="check-now" class="btn btn-quiet btn-small" type="button">Check now</button>
+        </div>
+      </header>
+      <div id="stream-error" class="stream-error" role="alert" hidden></div>
+      <div id="room" class="room" tabindex="-1">
+        <div class="skeleton" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      </div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript">This tracker needs JavaScript to show live facts.</p></noscript>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
